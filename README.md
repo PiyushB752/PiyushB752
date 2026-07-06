@@ -80,32 +80,6 @@ Features:
 Tech Used:
 React • CSS • Hooks
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PiyushB752&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PiyushB752&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiyushB752&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PiyushB752&theme=tokyonight&margin-w=10&margin-h=10&no-frame=true" />
-</p>
-
-## 📊 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PiyushB752&theme=tokyo-night&hide_border=true" />
-</p>
-
 ## 🌐 Connect With Me
 
 LinkedIn: [https://linkedin.com/in/Y](https://www.linkedin.com/in/piyush-bachani-081b54288)
