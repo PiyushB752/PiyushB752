@@ -197,6 +197,7 @@ A campus-focused application designed to bring useful student experiences into o
 - 💼 [LinkedIn](https://www.linkedin.com/in/piyush-bachani-081b54288/)
 - 🐙 [GitHub](https://github.com/PiyushB752)
 - 📧 [Email](mailto:bachanipiyush211@gmail.com)
+- 🌐 [Portfolio](https://piyush-exe.vercel.app/)
 
 ---
 
